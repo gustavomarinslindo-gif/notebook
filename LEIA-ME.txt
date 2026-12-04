@@ -1,0 +1,19 @@
+DIÁRIO — PROJETO ANDROID
+
+Este projeto transforma a versão HTML fornecida do Diário em um aplicativo Android simples (WebView).
+A compilação é feita pelo GitHub Actions, sem Android Studio no computador.
+
+COMO USAR:
+1. Extraia a pasta Diario-Android.zip.
+2. No GitHub, crie um repositório novo chamado Diario-Android.
+3. Escolha Public (ou Private, se preferir) e crie o repositório vazio.
+4. Use Add file > Upload files e envie o CONTEÚDO da pasta extraída, mantendo as pastas.
+5. Faça Commit changes.
+6. Abra a aba Actions do repositório. Aguarde o workflow Build Diário APK terminar com sucesso.
+7. Abra a execução concluída e, em Artifacts, baixe Diario-debug-apk.
+8. Extraia o ZIP baixado: dentro estará app-debug.apk.
+
+OBSERVAÇÕES:
+- Este é um APK de teste/debug, não uma versão assinada para publicar na Play Store.
+- O conteúdo HTML usa armazenamento local do WebView. Recursos que dependam de serviços externos, arquivos ausentes ou APIs ainda podem precisar de ajustes.
+- Não compartilhe chaves de API nem senhas no repositório.
